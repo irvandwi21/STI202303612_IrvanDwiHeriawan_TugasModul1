@@ -9,11 +9,7 @@ class ColumnWidget extends StatelessWidget {
       appBar: AppBar(title: const Text("Widget Column")),
       body: Column(
         mainAxisAlignment: MainAxisAlignment.center,
-        children: const [
-          Text("Kolom 1"),
-          Text("Kolom 2"),
-          Text("Kolom 3"),
-        ],
+        children: const [Text("Kolom 1"), Text("Kolom 2"), Text("Kolom 3")],
       ),
     );
   }
